@@ -1,0 +1,101 @@
+feature,model,direction
+Age_at_Release,EBM,↓
+Age_at_Release,XGBoost,↓
+Avg_Days_per_DrugTest,EBM,↑
+Avg_Days_per_DrugTest,XGBoost,↑
+Condition_Cog_Ed,EBM,↓
+Condition_Cog_Ed,XGBoost,↓
+Condition_MH_SA,EBM,↑
+Condition_MH_SA,XGBoost,↑
+Condition_Other,EBM,↑
+Condition_Other,XGBoost,↑
+Delinquency_Reports,EBM,↓
+Delinquency_Reports,XGBoost,↓
+Dependents,EBM,↑
+Dependents,XGBoost,↑
+DrugTests_Cocaine_Positive,EBM,↑
+DrugTests_Cocaine_Positive,XGBoost,↑
+DrugTests_Meth_Positive,EBM,↑
+DrugTests_Meth_Positive,XGBoost,↑
+DrugTests_Other_Positive,EBM,↑
+DrugTests_Other_Positive,XGBoost,↑
+DrugTests_THC_Positive,EBM,↑
+DrugTests_THC_Positive,XGBoost,↑
+Education_Level,EBM,↑
+Education_Level,XGBoost,↑
+Employment_Exempt,EBM,↓
+Employment_Exempt,XGBoost,↓
+Gang_Affiliated,EBM,↑
+Gang_Affiliated,XGBoost,↑
+Jobs_Per_Year,EBM,↑
+Jobs_Per_Year,XGBoost,↑
+Percent_Days_Employed,EBM,↓
+Percent_Days_Employed,XGBoost,↓
+Prior_Arrest_Episodes_DVCharges,EBM,↑
+Prior_Arrest_Episodes_DVCharges,XGBoost,↑
+Prior_Arrest_Episodes_Drug,EBM,↑
+Prior_Arrest_Episodes_Drug,XGBoost,↑
+Prior_Arrest_Episodes_Felony,EBM,↑
+Prior_Arrest_Episodes_Felony,XGBoost,↑
+Prior_Arrest_Episodes_GunCharges,EBM,↑
+Prior_Arrest_Episodes_GunCharges,XGBoost,↑
+Prior_Arrest_Episodes_Misd,EBM,↑
+Prior_Arrest_Episodes_Misd,XGBoost,↑
+Prior_Arrest_Episodes_PPViolationCharges,EBM,↑
+Prior_Arrest_Episodes_PPViolationCharges,XGBoost,↑
+Prior_Arrest_Episodes_Property,EBM,↑
+Prior_Arrest_Episodes_Property,XGBoost,↑
+Prior_Arrest_Episodes_Violent,EBM,↑
+Prior_Arrest_Episodes_Violent,XGBoost,↑
+Prior_Conviction_Episodes_DomesticViolenceCharges,EBM,↑
+Prior_Conviction_Episodes_DomesticViolenceCharges,XGBoost,↑
+Prior_Conviction_Episodes_Drug,EBM,↑
+Prior_Conviction_Episodes_Drug,XGBoost,↓
+Prior_Conviction_Episodes_Felony,EBM,↑
+Prior_Conviction_Episodes_Felony,XGBoost,↑
+Prior_Conviction_Episodes_GunCharges,EBM,↓
+Prior_Conviction_Episodes_GunCharges,XGBoost,↑
+Prior_Conviction_Episodes_Misd,EBM,↑
+Prior_Conviction_Episodes_Misd,XGBoost,↑
+Prior_Conviction_Episodes_PPViolationCharges,EBM,↓
+Prior_Conviction_Episodes_PPViolationCharges,XGBoost,↓
+Prior_Conviction_Episodes_Prop,EBM,↑
+Prior_Conviction_Episodes_Prop,XGBoost,↑
+Prior_Conviction_Episodes_Viol,EBM,↑
+Prior_Conviction_Episodes_Viol,XGBoost,↑
+Prior_Revocations_Parole,EBM,↑
+Prior_Revocations_Parole,XGBoost,↑
+Prior_Revocations_Probation,EBM,↓
+Prior_Revocations_Probation,XGBoost,↓
+Prison_Years,EBM,↓
+Prison_Years,XGBoost,↓
+Program_Attendances,EBM,↓
+Program_Attendances,XGBoost,↓
+Program_UnexcusedAbsences,EBM,↑
+Program_UnexcusedAbsences,XGBoost,↑
+Residence_Changes,EBM,↑
+Residence_Changes,XGBoost,↑
+Supervision_Risk_Score_First,EBM,↑
+Supervision_Risk_Score_First,XGBoost,↑
+Violations_ElectronicMonitoring,EBM,↑
+Violations_ElectronicMonitoring,XGBoost,↑
+Violations_FailToReport,EBM,↓
+Violations_FailToReport,XGBoost,↓
+Violations_Instruction,EBM,↑
+Violations_Instruction,XGBoost,↑
+Violations_MoveWithoutPermission,EBM,↓
+Violations_MoveWithoutPermission,XGBoost,↓
+flag_NeverDrugTested,EBM,↑
+flag_NeverDrugTested,XGBoost,↑
+flag_RiskScoreMissing,EBM,↓
+flag_RiskScoreMissing,XGBoost,↓
+Residence_PUMA,EBM,13 ↑
+Residence_PUMA,XGBoost,24 ↑
+Supervision_Level_First,EBM,Unknown ↑
+Supervision_Level_First,XGBoost,Unknown ↑
+Prison_Offense,EBM,Other ↑
+Race,EBM,WHITE ↑
+Gender,EBM,M ↑
+Race,XGBoost,WHITE ↑
+Gender,XGBoost,M ↑
+Prison_Offense,XGBoost,Other ↑

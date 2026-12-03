@@ -1,0 +1,5 @@
+feature,between,crosses_0_at,direction
+Percent_Days_Employed,0.63 and 0.66,0.65,risk goes down
+Jobs_Per_Year,0.50 and 0.53,0.5,risk goes up
+Age_at_Release,3.00 and 4.00,3.67,risk goes down
+Prior_Arrest_Episodes_PPViolationCharges,1.00 and 2.00,1.64,risk goes up

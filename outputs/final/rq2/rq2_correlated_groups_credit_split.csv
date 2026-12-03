@@ -1,0 +1,11 @@
+group,feature,feature_set,share_XGBoost,rank_mean_XGBoost,share_EBM,rank_mean_EBM
+G1,Percent_Days_Employed,dynamic,0.580190822499491,1.0,0.596324375802843,1.0
+G1,Jobs_Per_Year,dynamic,0.41980917750050883,2.0,0.40367562419715686,2.0
+G2,Prior_Arrest_Episodes_Drug,static,0.852291308935958,21.88,0.7860007990881529,22.74
+G2,Prior_Conviction_Episodes_Drug,static,0.14770869106404205,42.88,0.2139992009118471,41.68
+G3,Prior_Arrest_Episodes_Misd,static,0.6229597716146283,8.58,0.5778377994631977,12.38
+G3,Prior_Conviction_Episodes_Misd,static,0.37704022838537177,17.82,0.4221622005368023,20.3
+G4,Prior_Arrest_Episodes_Property,static,0.7824142041255294,17.4,0.6876873811106571,14.42
+G4,Prior_Conviction_Episodes_Prop,static,0.21758579587447052,37.36,0.3123126188893429,32.22
+G5,Prior_Arrest_Episodes_Felony,static,0.3925838962941677,6.16,0.40073229659841747,7.76
+G5,Prior_Arrest_Episodes_PPViolationCharges,static,0.6074161037058323,3.98,0.5992677034015826,4.1

@@ -1,0 +1,3 @@
+group,n,base_rate,selection_rate_XGBoost,selection_rate_EBM
+Black,9711,0.2655,0.4922,0.4801
+White,7592,0.262,0.4496,0.4478
