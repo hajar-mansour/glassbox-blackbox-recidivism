@@ -1,0 +1,113 @@
+model,term,contribution,row,value
+EBM,Age_at_Release,0.14376300848763915,14718,3
+EBM,Education_Level,0.09522019386277593,14718,2
+EBM,Dependents,0.017905036542893285,14718,1.0
+EBM,Prison_Years,-0.023741371548950615,14718,2
+EBM,Supervision_Risk_Score_First,0.013280141967656617,14718,6.0
+EBM,Prior_Arrest_Episodes_Felony,-0.07015969854289737,14718,3.0
+EBM,Prior_Arrest_Episodes_Misd,-0.06495497780468497,14718,0.0
+EBM,Prior_Arrest_Episodes_Violent,-0.07226879009019926,14718,0.0
+EBM,Prior_Arrest_Episodes_Property,-0.03550476392823318,14718,1.0
+EBM,Prior_Arrest_Episodes_Drug,0.06257958910546495,14718,2.0
+EBM,Prior_Arrest_Episodes_PPViolationCharges,-0.17880825479145077,14718,0.0
+EBM,Prior_Conviction_Episodes_Felony,-0.056620660879906665,14718,1.0
+EBM,Prior_Conviction_Episodes_Misd,-0.09734530823450442,14718,0.0
+EBM,Prior_Conviction_Episodes_Prop,-0.0076154732398452185,14718,1.0
+EBM,Prior_Conviction_Episodes_Drug,0.01829043700038668,14718,0.0
+EBM,Delinquency_Reports,0.059083426481648785,14718,0.0
+EBM,Program_Attendances,-0.028193763890796163,14718,6.0
+EBM,Program_UnexcusedAbsences,-0.020959298553374958,14718,0.0
+EBM,Residence_Changes,-0.03779475865512392,14718,0.0
+EBM,Avg_Days_per_DrugTest,0.09604711954967123,14718,141.2
+EBM,DrugTests_THC_Positive,-0.025650674356810226,14718,0.0
+EBM,DrugTests_Cocaine_Positive,-0.005815212254723953,14718,0.0
+EBM,DrugTests_Meth_Positive,-0.030476201708810886,14718,0.0
+EBM,DrugTests_Other_Positive,-0.006501857213582325,14718,0.0
+EBM,Percent_Days_Employed,-0.6066441565012697,14718,1.0
+EBM,Jobs_Per_Year,0.39403807671749086,14718,1.552053824362606
+EBM,Gender,-0.23581499798457142,14718,F
+EBM,Race,0.07513293825839999,14718,WHITE
+EBM,Residence_PUMA,-0.030717365897079046,14718,8
+EBM,Prison_Offense,-0.07327812403436135,14718,Drug
+EBM,Supervision_Level_First,0.06220481158091957,14718,High
+EBM,Gang_Affiliated,-0.06221952571829603,14718,0.0
+EBM,Prior_Arrest_Episodes_DVCharges,-0.017628640898861816,14718,0.0
+EBM,Prior_Arrest_Episodes_GunCharges,0.002971081564730678,14718,0.0
+EBM,Prior_Conviction_Episodes_Viol,-0.0005569367071897426,14718,0.0
+EBM,Prior_Conviction_Episodes_PPViolationCharges,0.03840088713267189,14718,0.0
+EBM,Prior_Conviction_Episodes_DomesticViolenceCharges,0.00103879538748678,14718,0.0
+EBM,Prior_Conviction_Episodes_GunCharges,0.0024657826764925284,14718,0.0
+EBM,Prior_Revocations_Parole,-0.02499291690836757,14718,0.0
+EBM,Prior_Revocations_Probation,0.026317976191067304,14718,0.0
+EBM,Condition_MH_SA,0.08494662311774501,14718,1.0
+EBM,Condition_Cog_Ed,-0.04266015068591951,14718,1.0
+EBM,Condition_Other,-0.030585876728263555,14718,0.0
+EBM,Violations_ElectronicMonitoring,-0.023105968452842046,14718,0.0
+EBM,Violations_Instruction,-0.012262340835368831,14718,0.0
+EBM,Violations_FailToReport,-0.0008575854109443086,14718,0.0
+EBM,Violations_MoveWithoutPermission,0.0006507657385123094,14718,0.0
+EBM,Employment_Exempt,-0.002515455665720562,14718,0.0
+EBM,flag_RiskScoreMissing,0.0012112504952124174,14718,0
+EBM,flag_NeverDrugTested,-0.026768990795965206,14718,0
+EBM,Prison_Years & Percent_Days_Employed,-0.06501997438188677,14718,
+EBM,Delinquency_Reports & Avg_Days_per_DrugTest,0.05355520991212247,14718,
+EBM,Delinquency_Reports & DrugTests_THC_Positive,-0.032458419305604065,14718,
+EBM,Delinquency_Reports & Jobs_Per_Year,-0.04582253042797882,14718,
+EBM,Avg_Days_per_DrugTest & DrugTests_THC_Positive,0.0938149800263492,14718,
+EBM,Avg_Days_per_DrugTest & DrugTests_Meth_Positive,0.010154775431268886,14718,
+EBM,Avg_Days_per_DrugTest & Percent_Days_Employed,-0.1141776261100985,14718,
+EBM,Avg_Days_per_DrugTest & Jobs_Per_Year,0.0673289159598734,14718,
+EBM,Avg_Days_per_DrugTest & Violations_MoveWithoutPermission,0.023076217494348048,14718,
+EBM,Percent_Days_Employed & Jobs_Per_Year,0.4601727745576293,14718,
+EBM,(intercept),-1.503702681193795,14718,
+XGBoost,Age_at_Release,0.11716815829277039,14718,3
+XGBoost,Education_Level,0.04224437102675438,14718,2
+XGBoost,Dependents,-0.006721791811287403,14718,1.0
+XGBoost,Prison_Years,0.008248807862401009,14718,2
+XGBoost,Supervision_Risk_Score_First,0.007561152335256338,14718,6.0
+XGBoost,Prior_Arrest_Episodes_Felony,-0.11562781035900116,14718,3.0
+XGBoost,Prior_Arrest_Episodes_Misd,-0.10591530799865723,14718,0.0
+XGBoost,Prior_Arrest_Episodes_Violent,0.0162931140512228,14718,0.0
+XGBoost,Prior_Arrest_Episodes_Property,-0.03772386908531189,14718,1.0
+XGBoost,Prior_Arrest_Episodes_Drug,0.06445804238319397,14718,2.0
+XGBoost,Prior_Arrest_Episodes_PPViolationCharges,-0.20455928146839142,14718,0.0
+XGBoost,Prior_Conviction_Episodes_Felony,-0.011653863824903965,14718,1.0
+XGBoost,Prior_Conviction_Episodes_Misd,-0.08044519275426865,14718,0.0
+XGBoost,Prior_Conviction_Episodes_Prop,0.0016716173849999905,14718,1.0
+XGBoost,Prior_Conviction_Episodes_Drug,0.004337212070822716,14718,0.0
+XGBoost,Delinquency_Reports,0.023401005193591118,14718,0.0
+XGBoost,Program_Attendances,-0.014609253033995628,14718,6.0
+XGBoost,Program_UnexcusedAbsences,-0.016803208738565445,14718,0.0
+XGBoost,Residence_Changes,-0.05217166990041733,14718,0.0
+XGBoost,Avg_Days_per_DrugTest,0.1273389309644699,14718,141.2
+XGBoost,DrugTests_THC_Positive,-0.04156825691461563,14718,0.0
+XGBoost,DrugTests_Cocaine_Positive,-0.008715076372027397,14718,0.0
+XGBoost,DrugTests_Meth_Positive,-0.03169297054409981,14718,0.0
+XGBoost,DrugTests_Other_Positive,-0.004748409613966942,14718,0.0
+XGBoost,Percent_Days_Employed,-0.559910774230957,14718,1.0
+XGBoost,Jobs_Per_Year,0.3368377387523651,14718,1.552053824362606
+XGBoost,Gender,-0.14065341651439667,14718,F
+XGBoost,Race,0.03929794579744339,14718,WHITE
+XGBoost,Residence_PUMA,0.011177227832376957,14718,8
+XGBoost,Prison_Offense,-0.05048534274101257,14718,Drug
+XGBoost,Supervision_Level_First,0.019056057557463646,14718,High
+XGBoost,Gang_Affiliated,-0.07659340649843216,14718,0.0
+XGBoost,Prior_Arrest_Episodes_DVCharges,-0.008413929492235184,14718,0.0
+XGBoost,Prior_Arrest_Episodes_GunCharges,-0.0010362225584685802,14718,0.0
+XGBoost,Prior_Conviction_Episodes_Viol,-0.0024616383016109467,14718,0.0
+XGBoost,Prior_Conviction_Episodes_PPViolationCharges,0.00428582401946187,14718,0.0
+XGBoost,Prior_Conviction_Episodes_DomesticViolenceCharges,-0.000651774404104799,14718,0.0
+XGBoost,Prior_Conviction_Episodes_GunCharges,-0.0004061164800077677,14718,0.0
+XGBoost,Prior_Revocations_Parole,-0.019550584256649017,14718,0.0
+XGBoost,Prior_Revocations_Probation,0.02003525197505951,14718,0.0
+XGBoost,Condition_MH_SA,0.09983884543180466,14718,1.0
+XGBoost,Condition_Cog_Ed,-0.046530831605196,14718,1.0
+XGBoost,Condition_Other,-0.0049106040969491005,14718,0.0
+XGBoost,Violations_ElectronicMonitoring,-0.018211446702480316,14718,0.0
+XGBoost,Violations_Instruction,-0.017020266503095627,14718,0.0
+XGBoost,Violations_FailToReport,0.0,14718,0.0
+XGBoost,Violations_MoveWithoutPermission,0.0005632037064060569,14718,0.0
+XGBoost,Employment_Exempt,0.0,14718,0.0
+XGBoost,flag_RiskScoreMissing,0.0,14718,0
+XGBoost,flag_NeverDrugTested,-0.00823960080742836,14718,0
+XGBoost,(intercept),-1.038447618484497,14718,
