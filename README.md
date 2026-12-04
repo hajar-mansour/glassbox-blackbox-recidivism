@@ -20,7 +20,7 @@ data/fulldataset.csv
 | `02_data_cleaning.py` | Builds the Year-2 sample (n = 17,303) and codes all features | `data/cleaned_year2.csv` |
 | `03_modelling.ipynb` | Repeated nested cross-validation (10 × 5) for LR, XGBoost and EBM on three feature sets | `outputs/final/` (fold scores, predictions, fold models) |
 | `03b_pairs_sensitivity_ebm.ipynb` | Sensitivity check: EBM with 5, 10 and 15 pair terms | `outputs/sensitivity/` |
-| `04_statistics_inlever.ipynb` | Corrected resampled t-tests (Nadeau & Bengio) with Holm correction (RQ1a, RQ1b) | `outputs/final/stats/` |
+| `04_statistics.ipynb` | Corrected resampled t-tests (Nadeau & Bengio) with Holm correction (RQ1a, RQ1b) | `outputs/final/stats/` |
 | `05_feature_importance.ipynb` | TreeSHAP vs. EBM importance and agreement (RQ2) | `outputs/final/rq2/` |
 | `06_rq3_error_fairness.ipynb` | Error rates, calibration and term contributions by race (RQ3) | `outputs/final/rq3/` |
 | `07_figures_thesis.ipynb` | All figures in the thesis (PNG and PDF, 300 dpi) | `outputs/figuresfinal/` |
