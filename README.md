@@ -27,7 +27,6 @@ data/fulldataset.csv
 
 Notebook 03 takes several hours. Its two largest outputs are attached to release **v1.0** of this repository because of their size: `fold_models_v1.zip` (the fitted fold models, `outputs/final/models_*.joblib`) and `predictions_v1.zip` (the out-of-fold predictions, `outputs/final/predictions_*.csv`). Unzip both into `outputs/final/` to run notebooks 04–07 without rerunning notebook 03.
 
-Notebook 07 also draws Figure 1 (the literature-gap diagram, section 12b).
 
 ## Environment
 
